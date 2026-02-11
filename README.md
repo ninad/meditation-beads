@@ -1,50 +1,42 @@
-# Welcome to your Expo app 👋
+# Meditation Beads 📿
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A digital mala for meditation, built with **React Native** (Expo) and **Reanimated**.
 
-## Get started
+![Meditation Beads Preview](https://github.com/user-attachments/assets/placeholder)
 
-1. Install dependencies
+## Features
 
+- **Tap to Breathe**: Tap anywhere to advance the bead.
+- **Organic Motion**: Beads slide with randomized, natural timing.
+- **Tactile Haptics**: complex vibration patterns simulate weight and friction.
+  - *Lingering Aftershock*: Taps trigger a fading pulse sequence.
+  - *Rising Intensity*: Hold to feel energy building up.
+- **Dynamic Visuals**: Each bead has a unique hue; active bead glows and scales up.
+- **Mala Settings**: 27, 54, or 108 bead cycles.
+
+## Tech Stack
+
+- **Expo** (SDK 50+)
+- **TypeScript**
+- **React Native Reanimated** (Physics-based animations)
+- **React Native Gesture Handler**
+- **Expo Haptics**
+- **Expo Linear Gradient**
+
+## Running Locally
+
+1. Install dependencies:
    ```bash
    npm install
    ```
 
-2. Start the app
-
+2. Start the app:
    ```bash
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+3. Scan the QR code with **Expo Go** (Android/iOS) to feel the haptics.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## License
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+MIT

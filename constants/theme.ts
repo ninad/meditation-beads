@@ -1,53 +1,88 @@
-/**
- * Below are the colors that are used in the app. The colors are defined in the light and dark mode.
- * There are many other ways to style your app. For example, [Nativewind](https://www.nativewind.dev/), [Tamagui](https://tamagui.dev/), [unistyles](https://reactnativeunistyles.vercel.app), etc.
- */
-
-import { Platform } from 'react-native';
-
-const tintColorLight = '#0a7ea4';
-const tintColorDark = '#fff';
+// Meditation Beads — Design Tokens
 
 export const Colors = {
-  light: {
-    text: '#11181C',
-    background: '#fff',
-    tint: tintColorLight,
-    icon: '#687076',
-    tabIconDefault: '#687076',
-    tabIconSelected: tintColorLight,
+  // Background
+  bgPrimary: '#1A1510',
+  bgSecondary: '#241E16',
+  bgCard: '#2A231A',
+  bgOverlay: 'rgba(0, 0, 0, 0.6)',
+
+  // Wood tones
+  woodLight: '#D2A679',
+  woodMedium: '#A0763D',
+  woodDark: '#8B6914',
+  woodDeep: '#6B4E1E',
+  woodShadow: '#3D2B0F',
+
+  // Guru bead (accent)
+  guruBead: '#C8956C',
+  guruBeadDark: '#8B5E3C',
+
+  // Text
+  textPrimary: '#E8DDD0',
+  textSecondary: '#9A8C7A',
+  textMuted: '#6B5F50',
+
+  // UI accents
+  accent: '#C4956A',
+  accentDim: 'rgba(196, 149, 106, 0.3)',
+  success: '#7CB07E',
+  divider: 'rgba(255, 255, 255, 0.06)',
+
+  // Sound icons
+  soundActive: '#C4956A',
+  soundInactive: '#6B5F50',
+};
+
+export const Spacing = {
+  xs: 4,
+  sm: 8,
+  md: 16,
+  lg: 24,
+  xl: 32,
+  xxl: 48,
+};
+
+export const BorderRadius = {
+  sm: 8,
+  md: 12,
+  lg: 20,
+  full: 9999,
+};
+
+export const Typography = {
+  counter: {
+    fontSize: 48,
+    fontWeight: '200' as const,
+    letterSpacing: 4,
   },
-  dark: {
-    text: '#ECEDEE',
-    background: '#151718',
-    tint: tintColorDark,
-    icon: '#9BA1A6',
-    tabIconDefault: '#9BA1A6',
-    tabIconSelected: tintColorDark,
+  counterTotal: {
+    fontSize: 20,
+    fontWeight: '300' as const,
+    letterSpacing: 2,
+  },
+  label: {
+    fontSize: 13,
+    fontWeight: '400' as const,
+    letterSpacing: 1.5,
+    textTransform: 'uppercase' as const,
+  },
+  body: {
+    fontSize: 15,
+    fontWeight: '400' as const,
+  },
+  caption: {
+    fontSize: 12,
+    fontWeight: '300' as const,
   },
 };
 
-export const Fonts = Platform.select({
-  ios: {
-    /** iOS `UIFontDescriptorSystemDesignDefault` */
-    sans: 'system-ui',
-    /** iOS `UIFontDescriptorSystemDesignSerif` */
-    serif: 'ui-serif',
-    /** iOS `UIFontDescriptorSystemDesignRounded` */
-    rounded: 'ui-rounded',
-    /** iOS `UIFontDescriptorSystemDesignMonospaced` */
-    mono: 'ui-monospace',
-  },
-  default: {
-    sans: 'normal',
-    serif: 'serif',
-    rounded: 'normal',
-    mono: 'monospace',
-  },
-  web: {
-    sans: "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif",
-    serif: "Georgia, 'Times New Roman', serif",
-    rounded: "'SF Pro Rounded', 'Hiragino Maru Gothic ProN', Meiryo, 'MS PGothic', sans-serif",
-    mono: "SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace",
-  },
-});
+// Bead sizes
+export const BeadConfig = {
+  sizes: [27, 54, 108] as const,
+  defaultSize: 27,
+  beadDiameter: 110, // Increased from 64 to 110
+  guruBeadDiameter: 120, // Increased from 72 to 120
+  beadGap: 4,
+  stringWidth: 3,
+};

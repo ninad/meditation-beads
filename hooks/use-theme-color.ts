@@ -1,21 +1,19 @@
 /**
- * Learn more about light and dark modes:
- * https://docs.expo.dev/guides/color-schemes/
+ * Simplified for single-theme (Dark) application.
+ * Ignores system color scheme and mapping, uses strictly defined Colors.
  */
 
 import { Colors } from '@/constants/theme';
-import { useColorScheme } from '@/hooks/use-color-scheme';
 
 export function useThemeColor(
   props: { light?: string; dark?: string },
-  colorName: keyof typeof Colors.light & keyof typeof Colors.dark
+  colorName: keyof typeof Colors
 ) {
-  const theme = useColorScheme() ?? 'light';
-  const colorFromProps = props[theme];
-
-  if (colorFromProps) {
-    return colorFromProps;
-  } else {
-    return Colors[theme][colorName];
+  // We prioritize the 'dark' prop if provided, otherwise fallback to our theme constant
+  // This maintains some compatibility with standard Expo components
+  if (props.dark) {
+    return props.dark;
   }
+
+  return Colors[colorName];
 }
